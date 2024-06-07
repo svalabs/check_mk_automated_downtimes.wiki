@@ -3,7 +3,7 @@ This is a bit different from the other ESX-use case.
 In this case ESX-servers were put into standby-mode to save energy.
 
 
-In this case we got alarms on the host itself and the VCenter.
+In this case we got alarms on the host itself and the VCenter (Unkown/missing data)
 
 This can be fixed with this rule:
 
