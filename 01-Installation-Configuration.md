@@ -77,7 +77,7 @@ Then you have to wait longer until the downtimes expire on their on (on you have
 
 ## 5 Conection options
 ### Automation user
-Required must have enough rights to see all hosts/serivces. Used to connect to LQ+RestAPIS
+Required must have enough rights to see all hosts/services. Used to connect to LQ+RestAPIS
 
 ### Connect to this central site
 In case of a distributed setup you must define the url+ ports on how to connect to the central site.
@@ -85,6 +85,15 @@ Otherwise only the local site will be queried.
 
 You can only use this to speed up REST-API call in local setups by defining 127.0.0.1 and the 
 5xxx-TCPPort for your instance. (This bypasses the SSL-Proxy in front of the instance)
+
+(!) This option must be also specified, when you are running in docker, or your frontend-apache
+is not reachable via localhost. In this case also specify 127.0.0.1 and the respective 5xxx-Backend-Port
+
+
+
+## 6 Servicetimeout
+In larger environments the rebuilding of the cache may take longer than the default serivcetimeout of 60s.
+so a larger value must be allow via "Service Timeout"-rule im CEE or ~/etc/nagios on CRE.
 
 
 
