@@ -7,7 +7,8 @@ In this case we got alarms on the host itself and the VCenter (Unkown/missing da
 
 This can be fixed with this rule:
 
-![grafik](https://github.com/svalabs/check_mk_automated_downtimes/assets/112542376/b5b6dbb8-45c5-4bef-bd98-2289a9a17031)
+![image](https://github.com/user-attachments/assets/d5e2eac5-f171-4758-95e4-33ccdf053229)
+
 
 In "Conditions" apply this rule to the ESX-hosts
 
